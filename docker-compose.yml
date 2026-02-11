@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  vue3-vant-mobile:
+    container_name: vue3-vant-mobile
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: vue3-vant-mobile:latest
+    ports:
+      - '8080:80'
+    restart: unless-stopped
+    networks:
+      - app-network
+    environment:
+      - NODE_ENV=production
+    labels:
+      - com.vue3-vant-mobile.description=Vue3 Vant Mobile Application
+      - com.vue3-vant-mobile.version=3.15.0
+
+networks:
+  app-network:
+    driver: bridge

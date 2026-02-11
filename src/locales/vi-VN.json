@@ -1,0 +1,133 @@
+{
+  "app": {
+    "name": "Vue3 Vant Mobile",
+    "description": "Mẫu ứng dụng web di động dựa trên hệ sinh thái Vue 3"
+  },
+
+  "navbar": {
+    "Home": "Trang chủ",
+    "Profile": "Hồ sơ",
+    "Mock": "🗂️ Mock",
+    "Charts": "📊 Biểu đồ",
+    "UnoCSS": "⚡ UnoCSS",
+    "Counter": "🍍 Trạng thái lưu trữ",
+    "KeepAlive": "♻️ Bộ nhớ đệm trang",
+    "ScrollCache": "📍 Bộ nhớ đệm cuộn",
+    "Login": "🧑‍💻 Đăng nhập",
+    "Register": "🧑‍💻 Đăng ký",
+    "ForgotPassword": "❓ Quên mật khẩu",
+    "Settings": "⚙️ Cài đặt",
+    "404": "⚠️ Trang 404",
+    "Undefined": "🤷 Tiêu đề không xác định"
+  },
+
+  "tabbar": {
+    "home": "TRANG CHỦ",
+    "profile": "HỒ SƠ"
+  },
+
+  "home": {
+    "darkMode": "🌗 Chế độ tối",
+    "language": "📚 Ngôn ngữ",
+    "settings": "Cài đặt",
+    "examples": "Ví dụ"
+  },
+
+  "profile": {
+    "login": "Đăng nhập",
+    "settings": "Cài đặt",
+    "docs": "Tài liệu"
+  },
+
+  "mock": {
+    "fromAsyncData": "Dữ liệu từ yêu cầu bất đồng bộ",
+    "noData": "Không có dữ liệu",
+    "pull": "Kéo",
+    "reset": "Đặt lại"
+  },
+
+  "charts": {
+    "January": "Tháng 1",
+    "February": "Tháng 2",
+    "March": "Tháng 3",
+    "April": "Tháng 4",
+    "May": "Tháng 5",
+    "June": "Tháng 6"
+  },
+
+  "counter": {
+    "description": "Trạng thái của bộ đếm này được lưu trữ qua Pinia. Thử làm mới trang để xem hoạt động."
+  },
+
+  "unocss": {
+    "title": "Xin chào, Unocss!",
+    "description": "Đây là một ví dụ đơn giản về Unocss đang hoạt động.",
+    "button": "Nút"
+  },
+
+  "keepAlive": {
+    "label": "Component hiện tại sẽ được lưu trong bộ nhớ đệm"
+  },
+
+  "scrollCache": {
+    "sectionTitle": "Tiêu đề phần",
+    "sectionText": "Văn bản phần văn bản văn bản văn bản văn bản văn bản văn bản",
+    "finished": "Đã đến cuối ~",
+    "loading": "Đang tải..."
+  },
+
+  "login": {
+    "login": "Đăng nhập",
+    "logout": "Đăng xuất",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "pleaseEnterEmail": "Vui lòng nhập email",
+    "pleaseEnterPassword": "Vui lòng nhập mật khẩu",
+    "signUp": "Nhấp để đăng ký",
+    "forgotPassword": "Quên mật khẩu?"
+  },
+
+  "forgotPassword": {
+    "email": "Email",
+    "code": "Mã",
+    "password": "Mật khẩu",
+    "confirmPassword": "Mật khẩu một lần nữa",
+    "pleaseEnterEmail": "Vui lòng nhập email",
+    "pleaseEnterCode": "Vui lòng nhập mã",
+    "pleaseEnterPassword": "Vui lòng nhập mật khẩu",
+    "pleaseEnterConfirmPassword": "Vui lòng nhập lại mật khẩu",
+    "passwordsDoNotMatch": "Mật khẩu không khớp",
+    "confirm": "Xác nhận",
+    "backToLogin": "Quay lại đăng nhập",
+    "getCode": "Lấy mã",
+    "gettingCode": "Đang lấy mã",
+    "sendCodeSuccess": "Đã gửi, mã là",
+    "passwordResetSuccess": "Đặt lại mật khẩu thành công"
+  },
+
+  "register": {
+    "email": "Email",
+    "code": "Mã",
+    "nickname": "Biệt danh",
+    "password": "Mật khẩu",
+    "confirmPassword": "Mật khẩu một lần nữa",
+    "pleaseEnterEmail": "Vui lòng nhập email",
+    "pleaseEnterCode": "Vui lòng nhập mã",
+    "pleaseEnterNickname": "Vui lòng nhập biệt danh",
+    "pleaseEnterPassword": "Vui lòng nhập mật khẩu",
+    "pleaseEnterConfirmPassword": "Vui lòng nhập lại mật khẩu",
+    "passwordsDoNotMatch": "Mật khẩu không khớp",
+    "confirm": "Xác nhận",
+    "backToLogin": "Quay lại đăng nhập",
+    "getCode": "Lấy mã",
+    "gettingCode": "Đang lấy mã",
+    "sendCodeSuccess": "Đã gửi, mã là",
+    "registerSuccess": "Đăng ký thành công"
+  },
+
+  "settings": {
+    "logout": "Đăng xuất",
+    "currentVersion": "Phiên bản hiện tại",
+    "confirmTitle": "Xác nhận thoát?"
+  }
+}

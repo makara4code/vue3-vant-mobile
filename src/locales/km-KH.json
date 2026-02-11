@@ -1,0 +1,133 @@
+{
+  "app": {
+    "name": "Vue3 Vant Mobile",
+    "description": "គំរូកម្មវិធីបណ្តាញទូរស័ព្ទដែលផ្អែកលើប្រព័ន្ធអេកូឡូស៊ី Vue 3"
+  },
+
+  "navbar": {
+    "Home": "ទំព័រដើម",
+    "Profile": "ប្រវត្តិរូប",
+    "Mock": "🗂️ Mock",
+    "Charts": "📊 គំនូសតាង",
+    "UnoCSS": "⚡ UnoCSS",
+    "Counter": "🍍 ស្ថានភាពជាអចិន្ត្រៃយ៍",
+    "KeepAlive": "♻️ ឃ្លាំងសម្ងាត់ទំព័រ",
+    "ScrollCache": "📍 ឃ្លាំងសម្ងាត់ការរំកិល",
+    "Login": "🧑‍💻 ចូល",
+    "Register": "🧑‍💻 ចុះឈ្មោះ",
+    "ForgotPassword": "❓ ភ្លេចពាក្យសម្ងាត់",
+    "Settings": "⚙️ ការកំណត់",
+    "404": "⚠️ ទំព័រ 404",
+    "Undefined": "🤷 ចំណងជើងមិនបានកំណត់"
+  },
+
+  "tabbar": {
+    "home": "ទំព័រដើម",
+    "profile": "ប្រវត្តិរូប"
+  },
+
+  "home": {
+    "darkMode": "🌗 របៀបងងឹត",
+    "language": "📚 ភាសា",
+    "settings": "ការកំណត់",
+    "examples": "ឧទាហរណ៍"
+  },
+
+  "profile": {
+    "login": "ចូល",
+    "settings": "ការកំណត់",
+    "docs": "ឯកសារ"
+  },
+
+  "mock": {
+    "fromAsyncData": "ទិន្នន័យពីសំណើអសមកាលកម្ម",
+    "noData": "គ្មានទិន្នន័យ",
+    "pull": "ទាញ",
+    "reset": "កំណត់ឡើងវិញ"
+  },
+
+  "charts": {
+    "January": "មករា",
+    "February": "កុម្ភៈ",
+    "March": "មីនា",
+    "April": "មេសា",
+    "May": "ឧសភា",
+    "June": "មិថុនា"
+  },
+
+  "counter": {
+    "description": "ស្ថានភាពនៃតួរាប់នេះត្រូវបានរក្សាទុកតាមរយៈ Pinia។ សាកល្បងធ្វើឱ្យទំព័រស្រស់ដើម្បីមើលការដំណើរការ។"
+  },
+
+  "unocss": {
+    "title": "សួស្តី, Unocss!",
+    "description": "នេះជាឧទាហរណ៍សាមញ្ញមួយនៃ Unocss កំពុងដំណើរការ។",
+    "button": "ប៊ូតុង"
+  },
+
+  "keepAlive": {
+    "label": "សមាសភាគបច្ចុប្បន្ននឹងត្រូវបានរក្សាទុក"
+  },
+
+  "scrollCache": {
+    "sectionTitle": "ចំណងជើងផ្នែក",
+    "sectionText": "អត្ថបទផ្នែក អត្ថបទ អត្ថបទ អត្ថបទ អត្ថបទ អត្ថបទ អត្ថបទ",
+    "finished": "បានទៅដល់ចុង ~",
+    "loading": "កំពុងផ្ទុក..."
+  },
+
+  "login": {
+    "login": "ចូល",
+    "logout": "ចាកចេញ",
+    "email": "អ៊ីមែល",
+    "password": "ពាក្យសម្ងាត់",
+    "pleaseEnterEmail": "សូមបញ្ចូលអ៊ីមែល",
+    "pleaseEnterPassword": "សូមបញ្ចូលពាក្យសម្ងាត់",
+    "signUp": "ចុចដើម្បីចុះឈ្មោះ",
+    "forgotPassword": "ភ្លេចពាក្យសម្ងាត់?"
+  },
+
+  "forgotPassword": {
+    "email": "អ៊ីមែល",
+    "code": "លេខកូដ",
+    "password": "ពាក្យសម្ងាត់",
+    "confirmPassword": "ពាក្យសម្ងាត់ម្តងទៀត",
+    "pleaseEnterEmail": "សូមបញ្ចូលអ៊ីមែល",
+    "pleaseEnterCode": "សូមបញ្ចូលលេខកូដ",
+    "pleaseEnterPassword": "សូមបញ្ចូលពាក្យសម្ងាត់",
+    "pleaseEnterConfirmPassword": "សូមបញ្ចូលពាក្យសម្ងាត់ម្តងទៀត",
+    "passwordsDoNotMatch": "ពាក្យសម្ងាត់មិនត្រូវគ្នា",
+    "confirm": "បញ្ជាក់",
+    "backToLogin": "ត្រឡប់ទៅការចូល",
+    "getCode": "ទទួលបានកូដ",
+    "gettingCode": "កំពុងទទួលបានកូដ",
+    "sendCodeSuccess": "បានផ្ញើ, លេខកូដគឺ",
+    "passwordResetSuccess": "ការកំណត់ពាក្យសម្ងាត់ឡើងវិញបានជោគជ័យ"
+  },
+
+  "register": {
+    "email": "អ៊ីមែល",
+    "code": "លេខកូដ",
+    "nickname": "ឈ្មោះហៅក្រៅ",
+    "password": "ពាក្យសម្ងាត់",
+    "confirmPassword": "ពាក្យសម្ងាត់ម្តងទៀត",
+    "pleaseEnterEmail": "សូមបញ្ចូលអ៊ីមែល",
+    "pleaseEnterCode": "សូមបញ្ចូលលេខកូដ",
+    "pleaseEnterNickname": "សូមបញ្ចូលឈ្មោះហៅក្រៅ",
+    "pleaseEnterPassword": "សូមបញ្ចូលពាក្យសម្ងាត់",
+    "pleaseEnterConfirmPassword": "សូមបញ្ចូលពាក្យសម្ងាត់ម្តងទៀត",
+    "passwordsDoNotMatch": "ពាក្យសម្ងាត់មិនត្រូវគ្នា",
+    "confirm": "បញ្ជាក់",
+    "backToLogin": "ត្រឡប់ទៅការចូល",
+    "getCode": "ទទួលបានកូដ",
+    "gettingCode": "កំពុងទទួលបានកូដ",
+    "sendCodeSuccess": "បានផ្ញើ, លេខកូដគឺ",
+    "registerSuccess": "ការចុះឈ្មោះបានជោគជ័យ"
+  },
+
+  "settings": {
+    "logout": "ចាកចេញ",
+    "currentVersion": "កំណែបច្ចុប្បន្ន",
+    "confirmTitle": "បញ្ជាក់ការចាកចេញ?"
+  }
+}

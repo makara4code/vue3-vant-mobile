@@ -1,0 +1,12 @@
+/**
+  Note: Why write two duplicate :root selectors?
+  Since Vant's theme variables are also declared under :root, in some cases they cannot be
+  successfully overridden due to specificity issues.
+  Using :root:root explicitly increases the specificity of your styles, ensuring successful
+  override of theme variables.
+**/
+
+:root:root {
+  // van-cell-group
+  --van-cell-group-inset-padding: 0;
+}

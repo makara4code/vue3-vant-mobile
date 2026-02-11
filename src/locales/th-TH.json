@@ -1,0 +1,133 @@
+{
+  "app": {
+    "name": "Vue3 Vant Mobile",
+    "description": "เทมเพลตแอปพลิเคชันเว็บมือถือที่สร้างจากระบบนิเวศ Vue 3"
+  },
+
+  "navbar": {
+    "Home": "หน้าแรก",
+    "Profile": "โปรไฟล์",
+    "Mock": "🗂️ Mock",
+    "Charts": "📊 กราฟ",
+    "UnoCSS": "⚡ UnoCSS",
+    "Counter": "🍍 สถานะถาวร",
+    "KeepAlive": "♻️ แคชหน้า",
+    "ScrollCache": "📍 แคชการเลื่อน",
+    "Login": "🧑‍💻 เข้าสู่ระบบ",
+    "Register": "🧑‍💻 ลงทะเบียน",
+    "ForgotPassword": "❓ ลืมรหัสผ่าน",
+    "Settings": "⚙️ การตั้งค่า",
+    "404": "⚠️ หน้า 404",
+    "Undefined": "🤷 ไม่มีชื่อหัวข้อ"
+  },
+
+  "tabbar": {
+    "home": "หน้าแรก",
+    "profile": "โปรไฟล์"
+  },
+
+  "home": {
+    "darkMode": "🌗 โหมดมืด",
+    "language": "📚 ภาษา",
+    "settings": "การตั้งค่า",
+    "examples": "ตัวอย่าง"
+  },
+
+  "profile": {
+    "login": "เข้าสู่ระบบ",
+    "settings": "การตั้งค่า",
+    "docs": "เอกสาร"
+  },
+
+  "mock": {
+    "fromAsyncData": "ข้อมูลจากคำขอแบบอะซิงโครนัส",
+    "noData": "ไม่มีข้อมูล",
+    "pull": "ดึง",
+    "reset": "รีเซ็ต"
+  },
+
+  "charts": {
+    "January": "ม.ค.",
+    "February": "ก.พ.",
+    "March": "มี.ค.",
+    "April": "เม.ย.",
+    "May": "พ.ค.",
+    "June": "มิ.ย."
+  },
+
+  "counter": {
+    "description": "สถานะของตัวนับนี้ถูกเก็บถาวรผ่าน Pinia ลองรีเฟรชหน้าเพื่อดูการทำงาน"
+  },
+
+  "unocss": {
+    "title": "สวัสดี, Unocss!",
+    "description": "นี่เป็นตัวอย่างง่ายๆ ของ Unocss ในการทำงาน",
+    "button": "ปุ่ม"
+  },
+
+  "keepAlive": {
+    "label": "คอมโพเนนต์ปัจจุบันจะถูกแคช"
+  },
+
+  "scrollCache": {
+    "sectionTitle": "หัวข้อส่วน",
+    "sectionText": "ข้อความส่วน ข้อความ ข้อความ ข้อความ ข้อความ ข้อความ ข้อความ",
+    "finished": "ถึงจุดสิ้นสุดแล้ว ~",
+    "loading": "กำลังโหลด..."
+  },
+
+  "login": {
+    "login": "เข้าสู่ระบบ",
+    "logout": "ออกจากระบบ",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "pleaseEnterEmail": "กรุณากรอกอีเมล",
+    "pleaseEnterPassword": "กรุณากรอกรหัสผ่าน",
+    "signUp": "คลิกเพื่อลงทะเบียน",
+    "forgotPassword": "ลืมรหัสผ่าน?"
+  },
+
+  "forgotPassword": {
+    "email": "อีเมล",
+    "code": "รหัส",
+    "password": "รหัสผ่าน",
+    "confirmPassword": "รหัสผ่านอีกครั้ง",
+    "pleaseEnterEmail": "กรุณากรอกอีเมล",
+    "pleaseEnterCode": "กรุณากรอกรหัส",
+    "pleaseEnterPassword": "กรุณากรอกรหัสผ่าน",
+    "pleaseEnterConfirmPassword": "กรุณากรอกรหัสผ่านอีกครั้ง",
+    "passwordsDoNotMatch": "รหัสผ่านไม่ตรงกัน",
+    "confirm": "ยืนยัน",
+    "backToLogin": "กลับไปหน้าเข้าสู่ระบบ",
+    "getCode": "รับรหัส",
+    "gettingCode": "กำลังรับรหัส",
+    "sendCodeSuccess": "ส่งแล้ว รหัสคือ",
+    "passwordResetSuccess": "รีเซ็ตรหัสผ่านสำเร็จ"
+  },
+
+  "register": {
+    "email": "อีเมล",
+    "code": "รหัส",
+    "nickname": "ชื่อเล่น",
+    "password": "รหัสผ่าน",
+    "confirmPassword": "รหัสผ่านอีกครั้ง",
+    "pleaseEnterEmail": "กรุณากรอกอีเมล",
+    "pleaseEnterCode": "กรุณากรอกรหัส",
+    "pleaseEnterNickname": "กรุณากรอกชื่อเล่น",
+    "pleaseEnterPassword": "กรุณากรอกรหัสผ่าน",
+    "pleaseEnterConfirmPassword": "กรุณากรอกรหัสผ่านอีกครั้ง",
+    "passwordsDoNotMatch": "รหัสผ่านไม่ตรงกัน",
+    "confirm": "ยืนยัน",
+    "backToLogin": "กลับไปหน้าเข้าสู่ระบบ",
+    "getCode": "รับรหัส",
+    "gettingCode": "กำลังรับรหัส",
+    "sendCodeSuccess": "ส่งแล้ว รหัสคือ",
+    "registerSuccess": "ลงทะเบียนสำเร็จ"
+  },
+
+  "settings": {
+    "logout": "ออกจากระบบ",
+    "currentVersion": "เวอร์ชันปัจจุบัน",
+    "confirmTitle": "ยืนยันการออกจากระบบ?"
+  }
+}

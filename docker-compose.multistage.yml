@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  vue3-vant-mobile:
+    container_name: vue3-vant-mobile-multistage
+    build:
+      context: .
+      dockerfile: Dockerfile.multistage
+      args:
+        - NODE_ENV=production
+    image: vue3-vant-mobile:multistage
+    ports:
+      - '8080:80'
+    restart: unless-stopped
+    networks:
+      - app-network
+    healthcheck:
+      test: [CMD, wget, --no-verbose, --tries=1, --spider, 'http://localhost/']
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    labels:
+      - com.vue3-vant-mobile.description=Vue3 Vant Mobile Application (Multi-stage Build)
+      - com.vue3-vant-mobile.version=3.15.0
+
+networks:
+  app-network:
+    driver: bridge
